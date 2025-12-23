@@ -5,7 +5,7 @@ function blowCandle() {
 
     if (cake.dataset.done) return;
 
-    cake.src = "images/cake_lilin_mati.png";
+    cake.src = "cake_lilin_mati.png";
     cake.dataset.done = "true";
 
     setTimeout(() => {
@@ -51,3 +51,4 @@ window.onload = () => {
         }, 1500);
     }
 };
+
