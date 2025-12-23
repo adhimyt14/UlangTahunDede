@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Baloo 2', cursive;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ffd6e0, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+body.dark {
+    background: linear-gradient(180deg, #1a1a2e, #16213e);
+}
+
+.card {
+    background: white;
+    width: 92%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    z-index: 2;
+    transition: 0.5s;
+}
+
+body.dark .card {
+    background: #222;
+    color: white;
+}
+
+h1 {
+    color: #ff5d8f;
+}
+
+.name {
+    color: #ff85a1;
+    margin-bottom: 10px;
+}
+
+/* CAKE */
+.cake-area {
+    margin: 20px 0;
+}
+
+.cake {
+    width: 190px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.cake:active {
+    transform: scale(0.95);
+}
+
+.hint {
+    font-size: 14px;
+    color: #ff5d8f;
+}
+
+/* TEXT */
+.message {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.wish {
+    display: none;
+    margin-top: 15px;
+    color: #ff5d8f;
+    animation: pop 0.5s ease;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+.gallery img {
+    width: 110px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* HEART FALL */
+.hearts span {
+    position: fixed;
+    top: -10px;
+    animation: fall linear infinite;
+    z-index: 1;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* BUTTONS */
+.fullscreen-btn,
+.dark-btn {
+    position: fixed;
+    bottom: 15px;
+    background: #ff5d8f;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.fullscreen-btn { right: 15px; }
+.dark-btn { left: 15px; }
+
+@keyframes pop {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
